@@ -1,6 +1,6 @@
 # Kai Horkan
 
-I work on quantitative research: asset pricing replications, and decisions that have to be made before the uncertainty resolves. I finished my M.S. in Operations Research at Columbia in December 2026, and did my B.S. in Industrial Engineering there too.
+I work on quantitative research: asset pricing replications, and decisions that have to be made before the uncertainty resolves. I completed my M.S. in Operations Research at Columbia in December 2026, and did my B.S. in Industrial Engineering there too.
 
 ## Projects
 
