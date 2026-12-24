@@ -8,6 +8,8 @@ I work on quantitative research: asset pricing replications, and decisions that 
 
 **[or-under-uncertainty](https://github.com/klhorkan-main/or-under-uncertainty)** has three operations research studies on synthetic data: staffing a queue, ordering stock in a supply chain, and routing a tanker fleet. Policies are tuned on one period and scored on another.
 
+**[penalty-kick-game](https://github.com/klhorkan-main/penalty-kick-game)** treats 279 World Cup shootout kicks as a zero-sum game and solves it with linear programs. It finds no detectable advantage for the team that kicks first: first teams won 15 of 30 shootouts.
+
 ## Background
 
 In summer 2026 I was a quantitative research intern with Bloomberg's BQuant Research team. In September I presented a poster replicating Gu, Kelly and Xiu (2020) at the Bloomberg–Columbia Machine Learning in Finance Conference.
